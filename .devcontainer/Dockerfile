@@ -1,4 +1,4 @@
-FROM node:26.14.0-slim
+FROM node:26.15.1-slim
 
 # Install essential packages
 RUN apt-get update && apt-get install -y \
