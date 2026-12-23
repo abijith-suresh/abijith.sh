@@ -4,6 +4,12 @@ All notable changes to this site are documented in this file.
 
 ## Unreleased
 
+### Changed — 2026-12-23
+
+- Move CI to the shared structure: `verify` and the browser suite run in separate
+  jobs, and CI connects to browsers in Playwright's container instead of
+  installing them.
+
 ### Changed — 2026-10-20
 
 - Split the repo documentation by purpose: `AGENTS.md` now covers only what the
