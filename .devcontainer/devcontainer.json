@@ -3,10 +3,14 @@
   "build": {
     "dockerfile": "Dockerfile"
   },
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
   "customizations": {
     "vscode": {
       "extensions": [
         "astro-build.astro-vscode",
+        "biomejs.biome",
         "editorconfig.editorconfig",
         "unifiedjs.vscode-mdx",
         "christian-kohler.path-intellisense",
@@ -34,6 +38,6 @@
       "onAutoForward": "notify"
     }
   },
-  "postCreateCommand": "bun install",
-  "remoteUser": "nodeuser"
+  "postCreateCommand": "mise trust && mise install && mise exec -- bun install --frozen-lockfile",
+  "remoteUser": "vscode"
 }
